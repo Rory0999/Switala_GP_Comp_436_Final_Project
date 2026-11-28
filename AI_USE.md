@@ -5,10 +5,10 @@
 **How it supported development:**
 
 * **Code generation:** drafted the simulation package (`microseismic/`), the browser interface (`web/`), the build script, the GitHub Actions workflow, the tests, the working example and this documentation. The solver follows the course notes' 8th-order stencil and `UUo`/`UUm` time loop. Design decisions made during development included the space-time picking imaging condition, the sponge tuning, and single-precision arithmetic for browser speed.
-* **Verification:** drafted the analytical test cases (2D Green's function, plane-wave reflection coefficient, time-reversal location), ran them, and wrote the verification notebook.
+* **Verification:** AI was used for plot code blocks, converting handwritten notes to LaTeX, and code debugging.
 * **Testing:** ran the test suite and exercised the web interface in a headless browser during development.
 
-**My responsibility:** I reviewed the generated code. I checked the governing equation, discretization, boundary and initial conditions, and source scaling against the course notes. I checked the verification results against the analytical solutions, and I confirmed the app's behaviour against my own understanding of the physics.
+**My responsibility:** I reviewed the generated code. I checked the governing equation, discretization, boundary and initial conditions, and source scaling against the course notes. Using Claude for some aspects I wrote and edited the verification notebook with the the analytical test cases (2D Green's function, plane-wave reflection coefficient, time-reversal location). I checked the verification results against the analytical solutions, and I confirmed the app's behaviour against my own understanding of the physics.
 
 # References and acknowledgements
 
