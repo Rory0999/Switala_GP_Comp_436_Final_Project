@@ -100,7 +100,7 @@ print(result["runs"]["true"]["metrics"]["mean_error"], result["runs"]["wrong"]["
 
 ## Browser dependencies
 
-* **Pyodide 0.27.7** from jsDelivr (`web/worker.js`), with its bundled **NumPy** — the only Python package the app loads.
+* **Pyodide 0.27.7** from jsDelivr (`web/worker.js`), which provides **Python 3.12.7** and **NumPy 2.0.2** (from Pyodide's package lock). NumPy is the only Python package the app loads.
 * No JavaScript libraries. Plots are drawn with the HTML canvas.
 * The browser budget: 241 × 241 visible nodes (+ sponge), about 1,900 time steps per pass, and 2–3 passes. Native NumPy takes about 8 s; a browser typically takes several times longer. For faster previews, choose the 5 m grid in *Numerics*.
 
